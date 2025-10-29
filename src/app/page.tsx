@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge"
 import { ArrowRight, Bot, Zap, Target, Users, CheckCircle } from "lucide-react"
 
 export const metadata: Metadata = {
-  title: "Home — Asif Langrah",
+  title: "Home — Abdul Hanan",
   description:
     "AI Automation Expert specializing in RAG systems, intelligent agents, and workflow automation. Transform your business with cutting-edge AI solutions.",
 }
@@ -37,7 +37,7 @@ export default function HomePage() {
 
             {/* Subheading */}
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">
-              I'm <strong>Asif Langrah</strong>, specializing in RAG systems, intelligent agents, and workflow
+              I'm <strong>Abdul Hanan</strong>, specializing in RAG systems, intelligent agents, and workflow
               automation. Let's build the future of your business together.
             </p>
 

@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { Button } from "@/components/ui/button"
-import { Card, CardContent } from "@/components/ui/card"
-import { Badge } from "@/components/ui/badge"
+
+
+
 import {
   MapPin,
   Calendar,
@@ -17,11 +17,14 @@ import {
   Linkedin,
   Github,
 } from "lucide-react"
+import { Badge } from "@/components/ui/badge"
+import { Card, CardContent } from "@/components/ui/card"
+import { Button } from "@/components/ui/button"
 
 export const metadata: Metadata = {
-  title: "About — Asif Langrah",
+  title: "About — Abdul Hanan",
   description:
-    "Learn about Asif Langrah, AI automation expert from Pakistan specializing in RAG systems, intelligent agents, and workflow automation.",
+    "Learn about Abdul Hanan, AI automation expert from Pakistan specializing in RAG systems, intelligent agents, and workflow automation.",
 }
 
 const skills = [
@@ -102,9 +105,9 @@ export default function AboutPage() {
                   Based in Pakistan
                 </Badge>
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                  Hi, I'm{" "}
+                  Hi, I'm{""}
                   <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                    Asif Langrah
+                    Abdul Hanan
                   </span>
                 </h1>
                 <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
@@ -129,7 +132,7 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20">
                   <img
-                    src="/professional-headshot-of-asif-langrah--ai-automati.png"
+                    src="/abdul.png"
                     alt="Asif Langrah - AI Automation Expert"
                     className="w-full h-full object-cover"
                   />
